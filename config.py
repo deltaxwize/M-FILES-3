@@ -29,7 +29,7 @@ SUPPORT_GROUP = os.environ.get("SUPPORT_GROUP", "")
 PORT = os.environ.get("PORT", "8070")
 
 #Database --⚠️ REQUIRED--
-DB_URI = os.environ.get("DATABASE_URL", "")
+DB_URI = os.environ.get("DATABASE_URL", "mongodb+srv://Kang:Kang@cluster0.rrpqxje.mongodb.net/?appName=Cluster0")
 
 DB_NAME = os.environ.get("DATABASE_NAME", "adbotv3Xheavy")
 
